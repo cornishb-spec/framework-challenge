@@ -1,0 +1,39 @@
+body {
+    background-color: #f8f1e3;
+    color: #182d29;
+    font-family: Georgia, serif;
+}
+
+.navbar, footer {
+    background-color: #182d29 !important;
+    border-top: 3px solid #d4af37;
+    border-bottom: 3px solid #d4af37;
+}
+
+header {
+    border-bottom: 3px double #d4af37;
+}
+
+h1, h2 {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+.navbar-brand {
+    color: #d4af37 !important;
+}
+
+.bg-light {
+    background-color: #ffffff !important;
+    border: 2px solid #d4af37;
+}
+
+.card {
+    border: 3px double #d4af37;
+    border-radius: 0;
+}
+
+.btn-dark {
+    background-color: #182d29;
+    border: 2px solid #d4af37;
+}
